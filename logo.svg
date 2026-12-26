@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+<title id="title">Spätshop One – Snack, Chill &amp; Game</title><desc id="desc">Rundes türkisblaues Spätshop-One-Logo mit gelbem Rand, Laden-Symbol, Snacks, Getränk und Gamepad.</desc>
+<defs><filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dx="0" dy="10"/><feComponentTransfer><feFuncA type="linear" slope=".65"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<circle cx="450" cy="450" r="405" fill="#050505"/><circle cx="450" cy="450" r="382" fill="#12b9ef" stroke="#ffe52e" stroke-width="12"/>
+<g fill="#ffe52e"><path d="M225 175l17 42 42 17-42 17-17 42-17-42-42-17 42-17z"/><path d="M675 175l17 42 42 17-42 17-17 42-17-42-42-17 42-17z"/></g>
+<g stroke="#050505" stroke-width="13" fill="none" stroke-linejoin="round"><path d="M315 265h270l-26-70H341z" fill="#12b9ef"/><path d="M315 265v24c0 25 39 25 39 0 0 25 39 25 39 0 0 25 39 25 39 0 0 25 39 25 39 0 0 25 39 25 39 0 0 25 39 25 39 0v-24" fill="#12b9ef"/><path d="M330 290v120h240V290M365 330h55v65h-55zM470 330h65v80h-65z"/><path d="M445 410v-30h45v30"/></g>
+<g filter="url(#shadow)" font-family="Arial Black,Impact,sans-serif" font-weight="900" text-anchor="middle" paint-order="stroke fill" stroke="#050505" stroke-linejoin="round">
+<text x="450" y="505" font-size="128" fill="#fff" stroke-width="24" transform="rotate(-4 450 505)">SPÄTSHOP</text><text x="450" y="650" font-size="158" fill="#ff1682" stroke-width="24" font-style="italic" transform="rotate(-7 450 650)">One</text></g>
+<g stroke="#050505" stroke-width="10" stroke-linecap="round" fill="none"><path d="M185 710h115m-105 27h95m-85 27h75M600 710h115m-105 27h95m-85 27h75"/></g>
+<g transform="translate(0 10)" stroke="#050505" stroke-width="10" stroke-linejoin="round"><path d="M270 725h85l-8 95h-69z" fill="#12b9ef"/><path d="M430 715h70l-6 105h-58z" fill="#ffe52e"/><path d="M455 715v-28h30l8-20" fill="none"/><path d="M580 765q15-55 65-30l25 15 25-15q50-25 65 30l-12 52-45-24-36 24-36-24-45 24z" fill="#12b9ef"/></g>
+<text x="450" y="865" text-anchor="middle" font-family="Arial Black,Impact,sans-serif" font-weight="900" font-size="48" fill="#fff" stroke="#050505" stroke-width="11" paint-order="stroke">SNACK, CHILL &amp; GAME</text>
+</svg>
