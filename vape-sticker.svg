@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">Vapes – Spätshop One</title><desc id="desc">Neonfarbener Sticker für E-Zigaretten, Vapes und Liquids.</desc>
+<defs>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#10d9ff"/><stop offset="1" stop-color="#174bff"/></linearGradient>
+ <linearGradient id="pink" x2="0" y2="1"><stop stop-color="#ff48ba"/><stop offset="1" stop-color="#e90075"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<path d="M92 75 Q105 30 165 30 H730 Q810 30 824 100 L865 405 Q875 480 795 495 H105 Q30 490 40 410 Z" fill="#05070c" stroke="#fff" stroke-width="15"/>
+<path d="M105 90 Q120 55 170 55 H720 Q785 55 795 110 L830 390 Q840 455 780 465 H120 Q65 460 72 405 Z" fill="#07111b" stroke="#12c9ed" stroke-width="12"/>
+<g filter="url(#glow)" stroke-linejoin="round">
+ <path d="M165 180 Q120 120 175 85 Q210 55 245 95 Q280 130 240 175" fill="none" stroke="#9defff" stroke-width="14" opacity=".8"/>
+ <path d="M280 190 Q245 135 300 105 Q350 80 365 130 Q380 165 345 195" fill="none" stroke="#d7faff" stroke-width="12" opacity=".7"/>
+</g>
+<g stroke="#07090d" stroke-width="13" stroke-linejoin="round">
+ <rect x="115" y="185" width="145" height="245" rx="35" fill="url(#blue)"/>
+ <rect x="135" y="145" width="105" height="55" rx="18" fill="#101722"/>
+ <rect x="145" y="220" width="85" height="135" rx="18" fill="#0b2338" stroke="#54e9ff" stroke-width="5"/>
+ <rect x="295" y="145" width="105" height="285" rx="28" fill="#151a25" stroke="#f20b91"/>
+ <rect x="315" y="105" width="65" height="55" rx="13" fill="#252c38" stroke="#f20b91"/>
+ <path d="M305 220 H390" stroke="#10d9ff" stroke-width="9"/>
+</g>
+<path d="M440 170 L490 95 L535 170 L585 95 L630 170 L680 95" fill="none" stroke="#f20b91" stroke-width="14" stroke-linecap="round" filter="url(#glow)"/>
+<text x="635" y="315" font-family="Arial,Helvetica,sans-serif" font-size="128" font-weight="900" font-style="italic" text-anchor="middle" fill="#fff" stroke="#05070c" stroke-width="22" paint-order="stroke">VAPE</text>
+<text x="635" y="315" font-family="Arial,Helvetica,sans-serif" font-size="128" font-weight="900" font-style="italic" text-anchor="middle" fill="#fff">VAPE</text>
+<path d="M105 465 H795" stroke="#f20b91" stroke-width="12" stroke-linecap="round"/>
+<rect x="92" y="390" width="716" height="112" rx="38" fill="#05070c" stroke="#10c9ed" stroke-width="10"/>
+<text x="450" y="438" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="900" text-anchor="middle" fill="#fff">E-ZIGARETTEN  •  VAPES</text>
+<text x="450" y="477" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" letter-spacing="5" text-anchor="middle" fill="#ffe21b">SPÄTSHOP ONE</text>
+</svg>
