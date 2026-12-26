@@ -9,16 +9,16 @@
   <style>
     :root{--bg:#10131b;--panel:#191f2c;--cyan:#54e6ef;--pink:#ff5ca8;--yellow:#ffe36e;--white:#f7f8fb;--muted:#aeb8c9}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 5%,#163541 0,transparent 36%),radial-gradient(ellipse at 90% 25%,#3b1c3c 0,transparent 30%),var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-    a{color:inherit}.wrap{width:min(1100px,92%);margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}.brand{font-weight:900;letter-spacing:.04em;font-size:1.15rem}.brand span{color:var(--cyan)}.nav a{font-size:.92rem;text-decoration:none;color:var(--muted);margin-left:22px}
+    a{color:inherit}.wrap{width:min(1100px,92%);margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.04em;font-size:1.15rem}.brand img{width:58px;height:58px;border-radius:50%;box-shadow:0 0 24px #12b9ef55}.brand span{color:var(--cyan)}.nav a{font-size:.92rem;text-decoration:none;color:var(--muted);margin-left:22px}
     .hero{padding:82px 0 90px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}.eyebrow{color:var(--cyan);font-weight:800;text-transform:uppercase;letter-spacing:.18em;font-size:.78rem}.hero h1{font-size:clamp(3.2rem,8vw,6.6rem);line-height:.95;margin:18px 0 24px;letter-spacing:-.06em}.hero h1 em{font-style:normal;color:var(--pink);text-shadow:0 0 28px #ff5ca855}.lead{color:var(--muted);font-size:1.15rem;max-width:570px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;text-decoration:none;padding:13px 20px;border-radius:999px;font-weight:800}.primary{background:var(--cyan);color:#071318;box-shadow:0 0 28px #54e6ef55}.secondary{border:1px solid #596476;color:var(--white)}
-    .art{min-height:330px;border:1px solid #ffffff20;border-radius:28px;background:linear-gradient(145deg,#222c3b,#171b29 60%,#3a1c39);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 25px 80px #0007}.art:before,.art:after{content:"";position:absolute;border-radius:50%;filter:blur(2px)}.art:before{width:230px;height:230px;background:#54e6ef22;top:-60px;right:-50px}.art:after{width:190px;height:190px;background:#ff5ca822;bottom:-60px;left:-30px}.snack{position:relative;z-index:1;text-align:center;font-size:6rem;filter:drop-shadow(0 12px 20px #0008)}.snack small{display:block;font-size:1rem;font-weight:900;letter-spacing:.22em;color:var(--yellow)}
+    .art{min-height:330px;border:1px solid #ffffff20;border-radius:28px;background:linear-gradient(145deg,#222c3b,#171b29 60%,#3a1c39);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 25px 80px #0007}.art:before,.art:after{content:"";position:absolute;border-radius:50%;filter:blur(2px)}.art:before{width:230px;height:230px;background:#54e6ef22;top:-60px;right:-50px}.art:after{width:190px;height:190px;background:#ff5ca822;bottom:-60px;left:-30px}.art img{position:relative;z-index:1;width:min(92%,420px);height:auto;filter:drop-shadow(0 18px 34px #0009)}
     section{padding:58px 0}.section-title{font-size:clamp(2rem,5vw,3.2rem);line-height:1.05;margin:0 0 14px}.sub{color:var(--muted);max-width:650px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}.card{background:#ffffff09;border:1px solid #ffffff18;border-radius:20px;padding:24px}.card .emoji{font-size:2rem}.card h3{margin:10px 0 6px}.card p{margin:0;color:var(--muted)}.band{margin:28px 0;padding:30px;border-radius:22px;background:linear-gradient(100deg,#54e6ef1c,#ff5ca81c);border:1px solid #ffffff20}.band strong{color:var(--yellow);font-size:1.15rem}.contact{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}.contact p{color:var(--muted);margin:8px 0 0}footer{border-top:1px solid #ffffff1a;padding:25px 0;color:var(--muted);font-size:.85rem}footer a{margin-right:16px}
     @media(max-width:760px){.hero{grid-template-columns:1fr;padding:55px 0}.art{min-height:240px}.cards{grid-template-columns:1fr}.nav a{margin-left:12px}.nav .links{display:flex;flex-wrap:wrap;justify-content:flex-end}.hero h1{font-size:clamp(3.1rem,16vw,5rem)}}
   </style>
 </head>
 <body>
   <header class="wrap nav">
-    <div class="brand">SPÄTSHOP <span>ONE</span></div>
+    <a class="brand" href="#" aria-label="Spätshop One Startseite"><img src="/logo.svg" alt="Spätshop One Logo"><span>SPÄTSHOP <span>ONE</span></span></a>
     <nav class="links"><a href="#angebot">Angebot</a><a href="#ueber-uns">Über uns</a><a href="#kontakt">Kontakt</a></nav>
   </header>
   <main>
@@ -29,7 +29,7 @@
         <p class="lead">Entdecke internationale Snacks, außergewöhnliche Drinks und leckere Überraschungen. Bei Spätshop One wartet immer etwas Neues auf dich.</p>
         <div class="actions"><a class="btn primary" href="#angebot">Unser Angebot entdecken</a><a class="btn secondary" href="https://www.instagram.com/spatshop_one/" target="_blank" rel="noopener">Instagram ansehen ↗</a></div>
       </div>
-      <div class="art" aria-label="Snack-Illustration"><div class="snack">🍭🥤🍿<small>GOOD VIBES · BIG TASTE</small></div></div>
+      <div class="art"><img src="/logo.svg" alt="Spätshop One – Snack, Chill & Game Logo"></div>
     </div>
     <section class="wrap" id="angebot">
       <div class="eyebrow">Was dich erwartet</div><h2 class="section-title">Mehr als nur ein Spätshop.</h2>
