@@ -52,7 +52,7 @@ section.content{padding:86px 0}
 .callout>*{position:relative;z-index:1}
 .callout .section-title{margin-bottom:12px}
 .opening-hours{margin:22px 0 18px;max-width:520px}.opening-hours h3{margin:0 0 10px;color:var(--yellow);font-size:1.15rem}.opening-hours dl{margin:0;display:grid;gap:8px}.opening-hours dl div{display:flex;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line);padding:7px 0}.opening-hours dt{color:var(--muted)}.opening-hours dd{margin:0;font-weight:800;text-align:right}
-footer{border-top:1px solid var(--line);padding:28px 0;color:#9ca8b6;font-size:.92rem}
+.contact-form{margin-top:30px;max-width:760px;display:grid;gap:16px}.contact-form label{display:grid;gap:7px;font-weight:800}.contact-form input,.contact-form textarea{width:100%;border:1px solid #344655;border-radius:12px;background:#0b1119;color:var(--white);padding:15px 16px;font:inherit}.contact-form input:focus,.contact-form textarea:focus{outline:2px solid var(--cyan);outline-offset:2px}.contact-form textarea{min-height:150px;resize:vertical}.contact-form button{border:0;cursor:pointer;font:inherit}.form-status{min-height:1.5em;color:var(--cyan);font-weight:700}.hp-field{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}\nfooter{border-top:1px solid var(--line);padding:28px 0;color:#9ca8b6;font-size:.92rem}
 .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .footer-links{display:flex;gap:18px;flex-wrap:wrap}
 footer a:hover{color:var(--yellow)}
@@ -80,7 +80,7 @@ footer a:hover{color:var(--yellow)}
   <a class="brand" href="#start" aria-label="Spätshop One – Startseite"><img class="logo" src="/spaetshop-logo.jpg" alt="Original-Logo Spätshop One"></a>
   <button class="menu-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">☰</button>
   <nav class="links" id="main-nav" aria-label="Hauptnavigation">
-   <a href="#sortiment">Sortiment</a><a href="#besuch">Besuch uns</a>
+   <a href="#sortiment">Sortiment</a><a href="#besuch">Besuch uns</a><a href="#kontakt">Kontakt</a>
   </nav>
  </div>
 </header>
@@ -123,13 +123,31 @@ footer a:hover{color:var(--yellow)}
   </div>
  </section>
 </main>
-<footer><div class="wrap footer-inner"><span>© <span id="year">2026</span> Spätshop One · Saalstraße 30, 06667 Weißenfels</span><div class="footer-links"><a href="https://www.instagram.com/spatshop_one/" target="_blank" rel="noopener noreferrer">Instagram</a></div></div></footer>
+<footer><div class="wrap footer-inner"><span>© <span id="year">2026</span> Spätshop One · Saalstraße 30, 06667 Weißenfels</span><div class="footer-links"><a href="#kontakt">Kontakt</a><a href="https://www.instagram.com/spatshop_one/" target="_blank" rel="noopener noreferrer">Instagram</a></div></div></footer>
 <script>
 const header=document.getElementById('site-header');
 const toggle=document.querySelector('.menu-toggle');
 toggle.addEventListener('click',()=>{const open=header.classList.toggle('menu-open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Menü schließen':'Menü öffnen');toggle.textContent=open?'✕':'☰';});
 document.querySelectorAll('#main-nav a').forEach(link=>link.addEventListener('click',()=>{header.classList.remove('menu-open');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Menü öffnen');toggle.textContent='☰';}));
-document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('year').textContent=new Date().getFullYear();\n
+const contactForm=document.getElementById('contact-form');
+if(contactForm){
+ contactForm.addEventListener('submit',async(event)=>{
+  event.preventDefault();
+  const status=document.getElementById('form-status');
+  const button=contactForm.querySelector('button[type="submit"]');
+  button.disabled=true;button.textContent='WIRD GESENDET …';status.textContent='';
+  try{
+   const response=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(contactForm)))});
+   const result=await response.json();
+   if(!response.ok)throw new Error(result.error||'Die Nachricht konnte nicht gesendet werden.');
+   status.textContent='Vielen Dank! Deine Nachricht wurde gesendet.';
+   contactForm.reset();
+  }catch(error){status.textContent=error.message||'Leider ist ein Fehler aufgetreten. Bitte versuche es später erneut.';}
+  finally{button.disabled=false;button.textContent='NACHRICHT SENDEN ↗';}
+ });
+}
+
 </script>
 </body>
 </html>
